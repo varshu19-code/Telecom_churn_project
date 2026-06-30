@@ -1,0 +1,31 @@
+cat <<EOF > .gitignore
+# --- Python Virtual Environment ---
+venv/
+.venv/
+env/
+**pycache**/
+*.py[cod]
+*$py.class
+
+# --- IDE & OS Metadata ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Environment & Secrets (CRITICAL) ---
+.env
+.env.local
+.secret
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+
+# --- Large Data & Models ---
+data/raw/
+models/*.pkl
+
+# --- Reports & Logs ---
+reports/figures/
+logs/
+EOF
